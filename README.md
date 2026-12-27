@@ -1,3 +1,5 @@
+> **Archived.** Built in December 2026 as an opt-in experiment for Claude Code, Codex and Pi: before each decision the agent writes one line saying what a human expert would do differently, and acts on it. It is no longer developed and the code is kept as is.
+
 # human-check
 
 An opt-in experiment for Claude Code, Codex and Pi: the agent writes one line before its decisions, "Human-check (<role>): <what a human <role> would do next that differs> → <what I do now>", and acts on it. Off unless the agent is started with `HUMAN_CHECK=1`.
